@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  
+  <!-- Primary Meta Tags -->
+  <title>titanXboarPRIME | Best Tool for Detailed Image Analysis by Quick Red Tech</title>
+  <meta name="title" content="titanXboarPRIME | Best Tool for Detailed Image Analysis by Quick Red Tech">
+  <meta name="description" content="The best tool for detailed image analysis powered by Google Gemini AI. Advanced object detection, atmosphere analysis, and technical insights. Created by Quick Red Tech, Chisom Life Ekeke, and Chisom Life Eke.">
+  <meta name="keywords" content="AI image analysis, visual intelligence, object detection, image recognition, Gemini AI, Quick Red Tech, titanXboarPRIME, Chisom Life Ekeke, Chisom Life Eke, QRT Innovation, machine learning, computer vision, best tool for detailed image analysis, advanced image analyzer, professional image analysis software">
+  <meta name="author" content="Quick Red Tech, Chisom Life Ekeke, Chisom Life Eke">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="b87F7vtcJGFWotr27KkED3fsd_6F18vvfeEuQWr-oNg" />
+  <link rel="canonical" href="https://titan-xboar-prime.vercel.app/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://titan-xboar-prime.vercel.app/">
+  <meta property="og:title" content="titanXboarPRIME | Best Tool for Detailed Image Analysis">
+  <meta property="og:description" content="The best tool for detailed image analysis powered by Google Gemini AI. Advanced object detection, atmosphere analysis, and technical insights. Created by Quick Red Tech, Chisom Life Ekeke, and Chisom Life Eke.">
+  <meta property="og:image" content="https://titan-xboar-prime.vercel.app/assets/banner.png">
+  <meta property="og:site_name" content="titanXboarPRIME">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://titan-xboar-prime.vercel.app/">
+  <meta property="twitter:title" content="titanXboarPRIME | Best Tool for Detailed Image Analysis">
+  <meta property="twitter:description" content="The best tool for detailed image analysis powered by Google Gemini AI. Upload images for instant object detection and analysis. By Quick Red Tech, Chisom Life Ekeke, and Chisom Life Eke.">
+  <meta property="twitter:image" content="https://titan-xboar-prime.vercel.app/assets/banner.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo-DdGpofPA.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/logo-DdGpofPA.png">
+  <link rel="apple-touch-icon" href="/assets/logo-DdGpofPA.png">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "titanXboarPRIME - Best Tool for Detailed Image Analysis",
+    "description": "The best tool for detailed image analysis powered by AI - comprehensive visual understanding and technical insights",
+    "url": "https://titan-xboar-prime.vercel.app/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web Browser",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Quick Red Tech",
+        "email": "quicredtech@gmail.com"
+      },
+      {
+        "@type": "Person",
+        "name": "Chisom Life Ekeke"
+      },
+      {
+        "@type": "Person",
+        "name": "Chisom Life Eke"
+      }
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <style>
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background-color: #050505;
+      color: #f0f0f0;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+      /* Mobile optimizations */
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      touch-action: manipulation;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .glass {
+      background: rgba(15, 15, 15, 0.8);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 61, 0, 0.1);
+    }
+    .prime-gradient {
+      background: linear-gradient(135deg, #ff3d00 0%, #ff8e53 100%);
+    }
+    .prime-glow {
+      box-shadow: 0 0 25px rgba(255, 61, 0, 0.25);
+    }
+    .tech-corner-br {
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+    }
+    .tech-corner-tl {
+      clip-path: polygon(15px 0, 100% 0, 100% 100%, 0 100%, 0 15px);
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(255, 61, 0, 0.15) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+    .scan-line {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(to right, transparent, #ff3d00, transparent);
+      position: absolute;
+      top: 0;
+      animation: scan 3s linear infinite;
+      opacity: 0.5;
+    }
+    @keyframes scan {
+      0% { top: 0%; }
+      100% { top: 100%; }
+    }
+    .json-worker {
+      scrollbar-width: thin;
+      scrollbar-color: #ff3d00 #111;
+    }
+    .json-worker::-webkit-scrollbar {
+      width: 4px;
+    }
+    .json-worker::-webkit-scrollbar-track {
+      background: #050505;
+    }
+    .json-worker::-webkit-scrollbar-thumb {
+      background: #ff3d00;
+      border-radius: 2px;
+    }
+    .json-worker::-webkit-scrollbar-thumb:hover {
+      background: #ff8e53;
+    }
+    
+    /* Enhanced animations */
+    @keyframes slide-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes glow-pulse {
+      0%, 100% { box-shadow: 0 0 25px rgba(255, 61, 0, 0.25); }
+      50% { box-shadow: 0 0 35px rgba(255, 61, 0, 0.4); }
+    }
+    
+    .animate-slide-up { animation: slide-up 0.5s ease-out; }
+    .animate-fade-in { animation: fade-in 0.3s ease-out; }
+    .animate-glow-pulse { animation: glow-pulse 2s ease-in-out infinite; }
+    
+    /* Mobile-specific improvements */
+    @media (max-width: 480px) {
+      .tech-corner-br {
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+      }
+      .tech-corner-tl {
+        clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%, 0 10px);
+      }
+    }
+    
+    /* Ensure proper touch targets */
+    button, .cursor-pointer {
+      min-height: 44px;
+      min-width: 44px;
+    }
+    
+    /* Safe area handling for mobile devices */
+    @supports (padding: max(0px)) {
+      .mobile-safe-bottom {
+        padding-bottom: max(24px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+
+<link rel="stylesheet" href="/index.css">
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-B3XVIwgR.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
